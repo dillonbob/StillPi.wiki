@@ -1,8 +1,18 @@
 # Application Software Features and Instructions
 
+
 ## Screen Layout
 
+The application is served from the Master Controller and is accessed over the local network.  Once the Master Controller is started and fully booted, the application can be accessed using any browser.  The Master Controller advertises itself as *stillpi.local* via mDNS on the local network.  If your computer, device or network doesn't support mDNS, you will need to determine the IP address of your Master Controller and browse to that IP address on port 3000.  For example *http://192.168.1.249:3000*.  
+
+Below is the main screen of the application.  As seen in the screen grab below, the main screen is divided into 3 panels:
+* Heater Control Panel
+* Sensors Panel
+* Session Recording Panel 
+
 ![Main Screen Layout](https://github.com/dillonbob/media/blob/master/MainScreenLayout.png)
+
+Each is described in turn in the following sections.  
 
 ## Sensors Panel
 
