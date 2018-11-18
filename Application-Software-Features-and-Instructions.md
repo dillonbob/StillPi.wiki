@@ -34,7 +34,13 @@ The sensors each have a unique ID that's assigned by the chip manufacturer.  Whe
 
 ## Heater Control Panel
 
+The Heater Control Panel is shown below.  It's setup to control 2 heating elements.  This is not a hard limit.  If you're so inclined you can fork this repo and create a version with more or fewer heating element controls.  Each heater controller has two modes, PID and constant power.  These are each explained in the following sections.  
+
 ![Heater Control Panel](https://github.com/dillonbob/media/blob/master/HeaterControlPanel.png)
+
+## PID mode
+
+The PID mode heater control is shown in the screen grab below.  The label (Boiler 1 in the screen grab) can be changed by clicking on it and changing it.  The application will remember your new label and use it from then on.  
 
 ![Heater PID Panel](https://github.com/dillonbob/media/blob/master/HeaterPidPanel.png)
 
