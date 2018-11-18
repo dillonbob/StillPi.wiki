@@ -12,7 +12,7 @@ The images below shows 2 remote sensor modules connected to a still.  The first 
 
 ![StillPi Hardware Kit](https://github.com/dillonbob/media/blob/master/Still2.JPG?raw=true)
 ![StillPi Hardware Kit](https://github.com/dillonbob/media/blob/master/Still1.JPG?raw=true)
-![StillPi Hardware Kit](https://github.com/dillonbob/media/blob/master/ColumnSensors.PNG?raw=true)
+![StillPi Hardware Kit](https://github.com/dillonbob/media/blob/master/ColumnSensors.png?raw=true)
 
 The hardware build above includes 2 5,500W heater ports.  To set it up you connect the master controller cords to a suitable power outlet and sun suitable extension cords from the master controller to the still boiler, hot liquor tank or the mash tun depending on whether you're distilling or making wort.  The temperature sensor modules are powered by battery packs and automatically connect to the configured wifi network.  Once the sensor module connects to the wifi network it automatically finds the master controller on the network, connects with it and makes it's sensors available to the master controller.  The sensors automatically appear in the UI and are available to the software that controls the heating elements.  
 
