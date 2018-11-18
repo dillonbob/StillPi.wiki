@@ -6,7 +6,13 @@
 
 ![Inside Master Controller.  ](https://github.com/dillonbob/media/blob/master/MasterInside3.JPG)
 
+The Master Controller consists of a metal case, a heatsink (the SSRs generate a lot of heat and require cooling), a Raspberry Pi Zero W, a separate WiFi antenna (the metal case will kill the WiFi signal), a power supply, 2 solid state relays (SSRs), electrical components for the heaters and the wall outlets and finally 2 PG25 glands for the cables.  These components are visible in the images above.  
+
 ![Master Raspberry Pi.  ](https://github.com/dillonbob/media/blob/master/MasterInsideRaspberryPi.JPG)
+
+The Raspberry Pi Zero W was selected because it's the lowest cost Raspberry Pi (RPi) and it has all required interfaces.  Another Raspberry Pi (e.g. RPi 3 b+) can be used as well.  In my build I put a temperature sensor inside the Master Controller to monitor SSR temperature.  This was eventually disabled in software due to performance issues that made the system sluggish.  If a lower resource 1-Wire driver Node.JS package is found this feature may be added back in the future.  
+
+The WiFi signals will not penetrate the metal case and so an external antenna is required.  Fortunately the Raspberry Pi Zero W was designed to support external antenna.  [Click here for an article that explains how to modify the RPi to use an external antenna.](https://www.briandorey.com/post/raspberry-pi-zero-w-external-antenna-mod)  Note that this modification requires soldering tools and experience soldering small components.  
 
 ![Master Controller power supply.  ](https://github.com/dillonbob/media/blob/master/MasterInsidePowerSupply.JPG)
 
