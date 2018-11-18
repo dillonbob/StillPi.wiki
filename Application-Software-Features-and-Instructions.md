@@ -20,17 +20,13 @@ The Sensors Panel is where networked sensors appear and where they can be monito
 
 The Sidebar panel, shown below this paragraph, can be pulled out by clicking the hamburger icon in the lower-left corner of the Sensors Panel.  The Sensor Selector Sidebar Panel will pull out to the right and cover the mains Sensors View.  In the Sidebar Panel each networked sensor is shown along with the current temperature and a selector checkbox.  The selector checkbox determines if the corresponding sensor is displayed in the main Sensors Panel.  By checking and unchecking the box the sensor is put in and taken out of the main Sensors Panel.  This feature allows you to de-clutter the main Sensors Panel by only displaying sensors that are used in your current activity.  The Sidebar Sensor Panel can be retracted left by clicking the X box that replaces the hamburger in the lower right corner of the sidebar.  
 
-
 ![Sensor Panel, Sidebar open.  ](https://github.com/dillonbob/media/blob/master/SensorsPanelSidebarOpen.png)
-
 
 The Main Sensor Panel, shown below the following paragraph, is where the sensors selected in the sidebar panel are displayed. This is the main panel where sensor values are monitored during distilling and mashing.  As sensor temperature values are updated, the color of the value is set to indicate the change in the value.  If the temperature goes up since the last value, then the new value is colored red to indicate hotter.  Similarly, if the temperature goes down, the value is colored blue to indicate colder. If it stays the same, the value is colored black.  This feature allows you to monitor changes in temperature at a glance.  
 
 In the Main Sensors Panel, the initial sensor order is random and is determined by the order that they are announced on the network.  The order can be changed by dragging sensors up or down the list and dropping them where in the list you want them.  This feature allows you to arrange the sensors in a logical way to aid monitoring temperature at a glance during a run.  For example, on my still I like to put the boiler sensors on top with the dephlegmator sensors under those and the cooling water sensors under the dephleg sensors.  Among the dephleg sensors, I like the sensor that is at the top of the column at the top of the stack and the temperature sensor that's under the dephlegmator in the second position.  And so on.  You can arrange the order of the sensors in a way that makes sense to you.  
 
-
 ![Sensor Panel, sidebar closed](https://github.com/dillonbob/media/blob/master/SensorsPanelSidebarClosed.png)
-
 
 The sensors each have a unique ID that's assigned by the chip manufacturer.  When you first bring up your system the application will use this unique ID as the displayed label for the sensor.  You can change this random label to a descriptive label by clicking on the label and changing it.  Once you change it, the application stores this new label and will always show this user-friendly label from now on.  When first setting up these labels you have to determine which physical sensor corresponds to the random ID.  To do this I hold a single sensor in my palm and watch for the sensor that starts to increase in temperature.  I then assign that sensor with a user-friendly label.  I also number the sensors on the wireless sensor module and include this number in the label to make future setup easier.  
 
