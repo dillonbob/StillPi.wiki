@@ -44,6 +44,8 @@ The PID mode heater control is shown in the screen grab below.  The label (Boile
 
 The green box in the middle is where the PID target temperature is set.  Click on it to change the target temperature and type in a new target.  The pull-down menu below the target temperature is where the target sensor is selected.  All sensors on the network will be listed in the menu.  For example, you may choose the temperature sensor under the dephleg, or you may choose the boiler temperature sensor depending on what you're doing (mash, distill) and your technique.  The black box on the bottom is the limit temperature.  This is a secondary control.  The burner is shut off if this limit is exceeded.  This limit over-rides the PID target and serves as a safety if useful.  The pull down menu selects the temperature sensor to use for the limit.  The use-case that this feature was designed for is to prevent puking the column when you set the PID sensor to be the column vapor temperature.  You can set the PID target to monitor the vapor temp below the dephleg to push the column into equilibrium.  At the same time you don't want the boiler to overheat and puke the column.  You can set the PID temperature to monitor the sensor below the dephleg and the limit to monitor the boiler.  Set the limit temp to ~205 so that the column doesn't puke and set the PID temp to heads vapor temp (~168 degrees F).  This is the intended use case, but there may be other uses for this feature.  If you do not want to use this feature, for example, only monitor the boiler temp, simply choose the same sensor for both PID and limit and set the limit temp above the PID temp.  
 
+The heater can be turned on and off using the power button in the lower right corner of this panel.  
+
 ![Heater PID Panel](https://github.com/dillonbob/media/blob/master/HeaterPidPanel.png)
 
 ## Constant Power Mode
@@ -51,6 +53,8 @@ The green box in the middle is where the PID target temperature is set.  Click o
 The Constant Power mode heater control is shown in the screen grab below.  The label (Boiler 1 in the screen grab) can be changed by clicking on it and changing it.  The application will remember your new label and use it from then on.
 
 Constant power mode allows you to set the output power of the heater as a percentage of the max power of the heating element.  My heaters are 5,500W each so when the Constant Power mode is selected and set to 50%, the heater is outputting 2,750W of power constantly.  I use this mode when distilling and I've learned which values I need to use as the run progresses from foreshots to shutdown.  There are likely other uses for this mode depending on your particular technique.  
+
+The heater can be turned on and off using the power button in the lower right corner of this panel.  
 
 ![Heater Power Panel](https://github.com/dillonbob/media/blob/master/HeaterPowerPanel.png)
 
