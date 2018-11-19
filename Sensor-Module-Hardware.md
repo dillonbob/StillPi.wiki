@@ -1,5 +1,12 @@
 [Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)# Sensor Module Hardware
 
+![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside3.JPG)
+
+![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside4.JPG)
+
+![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside1.JPG)
+
+
 ![Sensor module wiring diagram.  ](https://github.com/dillonbob/media/blob/master/SensorModuleWiring.png)
 
 ## Sensor Module BoM
