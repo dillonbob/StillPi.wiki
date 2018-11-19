@@ -44,4 +44,4 @@ The wiring of the Master Controller is based on [CraftBeerPi.](http://web.craftb
 | IPX.UFL Male antenna Connector             | 1        |  $4.99      |  $4.99        | [Source](https://www.amazon.com/gp/product/B071JNGHWQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                             |
 | Power Supply - 1.2A, 5V                    | 1        |  $7.88      |  $7.88        | [Source](https://www.amazon.com/gp/product/B01FA0KJFA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                             |
 | 40A Solid State Relay                      | 2        |  $11.99     |  $23.98       | [Source](https://www.amazon.com/INKBIRD-Solid-State-SSR-40DA-24-380V/dp/B00HV974KC/ref=sr_1_3?ie=UTF8&qid=1542641676&sr=8-3&keywords=40A+ssr)                 |
-| *Total*                                      |          |             |  *$185.51*      |
+| #Total#                                      |          |             |  #$185.51#      |
