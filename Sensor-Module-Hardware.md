@@ -22,4 +22,5 @@
 | 4.7k Ohm resistors                           | 1        |  $5.81      |  $5.81        | [Source](https://www.amazon.com/gp/product/B0185FC5OK/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                                                  |
 | Power Bank 4000mAh USB External Battery Pack | 1        |  $10.69     |  $10.69       | [Source](https://www.amazon.com/gp/product/B01ERCKWUY/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                                                  |
 | Velcro pads for battery                      | 1        |  $2.97      |  $2.97        | [Source](https://www.amazon.com/Scotch-Multi-Purpose-Fasteners-Black-RF7021/dp/B000GAZ7H0/ref=sr_1_11?s=electronics&ie=UTF8&qid=1542640725&sr=1-11&keywords=velcro)                |
+| Module hanger                                | 1        |  $14.95     |  $14.95       | [Source](https://www.ebay.com/itm/252973818971)                |
 | **Total**                                        |          |             |  **$69.17**       |
