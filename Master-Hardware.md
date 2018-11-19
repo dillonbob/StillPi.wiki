@@ -20,7 +20,9 @@ The power supply is a 5V, 1.2A power supply that can take up to 240VAC input.  T
 
 ![Master Controller SSRs.  ](https://github.com/dillonbob/media/blob/master/MasterInside4.JPG)
 
-Below is the wiring diagram for the Master Controller.  
+## Master Controller Wiring
+
+The wiring of the Master Controller is based on [http://web.craftbeerpi.com/hardware/](CraftBeerPi.)  Below is the wiring diagram for the Master Controller.  
 
 ![Master wiring.  ](https://github.com/dillonbob/media/blob/master/MasterWiring.png)
 
