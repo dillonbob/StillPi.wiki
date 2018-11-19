@@ -28,3 +28,20 @@ The wiring of the Master Controller is based on [CraftBeerPi.](http://web.craftb
 
 
 ## Bill of Materials
+
+| Item                                       | Qualtity |  Unit Cost  | Extended Cost | Source                                                                                                                                              |
+|--------------------------------------------|----------|-------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Case                                       | 1        |  $23.00     |  $23.00       | https://www.amazon.com/gp/product/B005T7RPFC/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| Heatsink                                   | 1        |  $22.99     |  $22.99       | https://www.amazon.com/gp/product/B01HMCYV80/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| Thermal paste                              | 1        |  $6.60      |  $6.60        | https://www.amazon.com/gp/product/B01D0S7H8Q/ref=oh_aui_search_detailpage?ie=UTF8&th=1                                                              |
+| Cable glands for input power cables - PG25 | 1        |  $4.99      |  $4.99        | https://www.amazon.com/YXQ-Waterproof-Adjustable-Connector-16-21mm/dp/B071LFT68P/ref=sr_1_9?s=hi&ie=UTF8&qid=1542573167&sr=1-9&keywords=PG25++Gland |
+| L6-30R 240V, 30A Panel-Mount Recepticle    | 2        |  $9.99      |  $19.98       | https://www.amazon.com/gp/product/B01CXEB6BM/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| 10/4 300V cable - by-the-foot              | 12       |  $1.52      |  $18.24       | https://www.homedepot.com/p/Southwire-By-the-Foot-10-4-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55812699/204725136                      |
+| L14-30P 125/250V Plug                      | 2        |  $15.61     |  $31.22       | https://www.homedepot.com/p/Reliance-Controls-Twist-Lock-30-Amp-125-250-Volt-Plug-L1430P/202216504                                                  |
+| RPi Zero W                                 | 1        |  $10.00     |  $10.00       | https://www.canakit.com/raspberry-pi-zero-wireless.html?src=raspberrypi                                                                             |
+| SD Card - 8GB                              | 1        |  $5.99      |  $5.99        | https://www.amazon.com/Kingston-microSDHC-Memory-SDC4-8GBET/dp/B00200K1TS/ref=sr_1_3?ie=UTF8&qid=1542641459&sr=8-3&keywords=8GB+micro+sd+card       |
+| Rpi antenna                                | 1        |  $5.65      |  $5.65        | https://www.amazon.com/gp/product/B07B8N3TK7/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| IPX.UFL Male antenna Connector             | 1        |  $4.99      |  $4.99        | https://www.amazon.com/gp/product/B071JNGHWQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| Power Supply - 1.2A, 5V                    | 1        |  $7.88      |  $7.88        | https://www.amazon.com/gp/product/B01FA0KJFA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1                                                             |
+| 40A Solid State Relay                      | 2        |  $11.99     |  $23.98       | https://www.amazon.com/INKBIRD-Solid-State-SSR-40DA-24-380V/dp/B00HV974KC/ref=sr_1_3?ie=UTF8&qid=1542641676&sr=8-3&keywords=40A+ssr                 |
+| Total                                      |          |             |  $185.51      |
