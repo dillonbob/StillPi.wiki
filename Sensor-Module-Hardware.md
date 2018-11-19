@@ -1,1 +1,1 @@
-# Sensor Module Hardware
+[Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)# Sensor Module Hardware
