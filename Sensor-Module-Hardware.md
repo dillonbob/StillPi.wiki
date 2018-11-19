@@ -1,7 +1,7 @@
 [Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)# Sensor Module Hardware
 
 
-##Sensor Module BoM
+## Sensor Module BoM
 
 | Item                                         | Qualtity |  Unit Cost  | Extended Cost |                                                                                                                                                                   |
 |----------------------------------------------|----------|-------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
