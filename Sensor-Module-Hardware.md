@@ -4,7 +4,7 @@
 
 ## Sensor Module BoM
 
-| Item                                         | Qualtity |  Unit Cost  | Extended Cost |                                                                                                                                                                   |
+| Item                                         | Quantity |  Unit Cost  | Extended Cost |                                                                                                                                                                   |
 |----------------------------------------------|----------|-------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Case                                         | 1        |  $12.74     |  $12.74       | [Source](https://www.amazon.com/gp/product/B01F3TTDTQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                                                  |
 | RPi Zero W                                   | 1        |  $10.00     |  $10.00       | [Source](https://www.canakit.com/raspberry-pi-zero-wireless.html?src=raspberrypi)                                                                                                  |
