@@ -29,7 +29,7 @@ The wiring of the Master Controller is based on [CraftBeerPi.](http://web.craftb
 
 ## Bill of Materials
 
-| Item                                       | Qualtity |  Unit Cost  | Extended Cost | Source                                                                                                                                              |
+| Item                                       | Qualtity |  Unit Cost  | Extended Cost |                                                                                                                                              |
 |--------------------------------------------|----------|-------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Case                                       | 1        |  $23.00     |  $23.00       | [Source](https://www.amazon.com/gp/product/B005T7RPFC/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                             |
 | Heatsink                                   | 1        |  $22.99     |  $22.99       | [Source](https://www.amazon.com/gp/product/B01HMCYV80/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)                                                             |
