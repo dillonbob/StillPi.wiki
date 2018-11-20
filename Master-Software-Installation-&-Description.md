@@ -32,7 +32,7 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
      - Verify install: 
          - node –v
          - npm version
-4. Install all required Node.JS packages:
+4. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
      - npm i -save liquid-pid
      - npm i -save mqtt
      - npm i -save mosca
@@ -43,5 +43,11 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
      - npm i --save onoff
      - npm i --save jquery
      - npm i --save w1temp
+5. Create a directory for StillPi - md ~/StillPi
+6. Change directory to the new StillPi directory - cd ~/StillPi
+7. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
+Setup automatic start for the StillPi app
+     - sudo nano /etc/rc.local
+     - Add: *node /home/pi/StillPi/master.js* to the end of the file.  
 
 
