@@ -28,10 +28,20 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
 - Get URL of latest node for ARM v6 (Rpi zero W) [here](https://nodejs.org/en/download/current/)
 - Download latest version of Node.JS using the URL found in the previous step: *curl URL > filename*.  (for example Download it from Rpi command line: curl https://nodejs.org/dist/v10.10.0/node-v10.10.0-linux-armv6l.tar.xz > node-v10.10.0-linux-armv6l.tar.xz)
 - Install to /usr/local using file downloaded in previous step - *tar --strip-components 1 -xf filename* (for example  *tar --strip-components 1 -xf ~/node-v10.10.0-linux-armv6l.tar.xz*)
-- Go back to home – *cd ~ *
+- Go back to home – 'cd ~'
 - Verify install: 
      - node –v
      - npm version
-
+4. Install all required Node.JS packages:
+- npm i -save liquid-pid
+- npm i -save mqtt
+- npm i -save mosca
+- npm i -save jsonfile
+- npm i -save mdns
+- npm i -save express
+- npm i -save socket.io
+- npm i --save onoff
+- npm i --save jquery
+- npm i --save w1temp
 
 
