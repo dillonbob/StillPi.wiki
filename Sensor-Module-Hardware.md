@@ -1,4 +1,6 @@
-[Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)# Sensor Module Hardware
+# Sensor Module Hardware
+
+[Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside3.JPG)
 
@@ -9,7 +11,7 @@
 Care must be taken when wiring the sensors.  The 1-Wire bus is sensitive to wiring topology.  If sensors 
 ![Sensor module wiring diagram.  ](https://github.com/dillonbob/media/blob/master/SensorModuleWiring.png)
 
-## Sensor Module BoM
+## Sensor Module Bill of Materials
 
 | Item                                         | Quantity |  Unit Cost  | Extended Cost |                                                                                                                                                                   |
 |----------------------------------------------|----------|-------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
