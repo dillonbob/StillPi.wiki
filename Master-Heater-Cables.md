@@ -8,3 +8,9 @@ Below is a picture of my cables with my Master Controller.
 
 ## Bill of Materials
 
+| Item                          | Qualtity |  Unit Cost  | Extended Cost | Source                                                                                                                         |
+|-------------------------------|----------|-------------|---------------|--------------------------------------------------------------------------------------------------------------------------------|
+| 10/4 300V cable - by-the-foot | 50       |  $1.52      |  $76.00       | [Source](https://www.homedepot.com/p/Southwire-By-the-Foot-10-4-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55812699/204725136) |
+| L14-30P 125/250V Plug         | 2        |  $15.61     |  $31.22       | [Source](https://www.homedepot.com/p/Reliance-Controls-Twist-Lock-30-Amp-125-250-Volt-Plug-L1430P/202216504)                             |
+| L6-30R 125/250V Recepticle    | 2        |  $13.99     |  $27.98       | [Source](https://www.brewhardware.com/product_p/nemal630r.ht)m                                                                           |
+| **Total**                         |          |             |  **$107.22**      |
