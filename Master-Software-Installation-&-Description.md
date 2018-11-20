@@ -20,6 +20,7 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
 - [jQuery](https://www.npmjs.com/package/jquery) - JavaScript cross-browser compatibility and helper library.  
 - [w1temp](https://www.npmjs.com/package/w1temp) - Library for 1-Wire Bus I/O.  
 - [jsonfile](https://www.npmjs.com/package/jsonfile) - Simple JSON file I/O library to handle permanent user settings like modes and labels. 
+- [dragula](https://www.npmjs.com/package/dragula) - Used for sensor drag-and-drop functionality in the UI.  
 
 ## Master Controller Setup
 1. [Download](https://www.raspberrypi.org/downloads/) and [install](https://www.raspberrypi.org/documentation/installation/installing-images/) Raspian OS to the SD card.  The headless version is what I used but the desktop version should work fine as well (untested).  Leave the SD Card in you machine and do not unmount it after burning the OS image.  
