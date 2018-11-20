@@ -1,1 +1,23 @@
 # Master Software Installation & Description
+
+The Master Controller is built using the following technologies:
+* Raspberry Pi and Raspbian OS - Hardware and Operating System
+* Node.JS - Application execution environment.  
+* MQTT - Telemetry messaging system.  Used for all communication between the Master Controller and Sensor modules.  
+* mDNS - Network discovery protocol.  The Master Controller announces its MQTT broker services for Sensor Modules to discover.  The Master Module also announces it's HTTP server that serves the user interface application.  
+* WebSocket - The WebSocket protocol is used for real-time communication between the web client UI and the Master Controller application to relay temperature values, to the UI and for user input on heater modes, labels, etc.  
+* AJAX - the combination of HTML5, CSS and JavaScript is used to create a smooth and user-friendly interface over the local network.  
+* 1-Wire Bus - 1-Wire bus temperature sensors and corresponding Node.JS software enables inexpensive temperature sensors that are easy to support in software.  
+
+
+The Master Controller software is an Node.JS application.  It uses multiple Node.JS packages for various purposes; they are:
+* [MQTT](https://www.npmjs.com/package/mqtt) - this is the client MQTT library used by both the Master Controller as well as the Sensor Module.  
+* [Mosca](https://www.npmjs.com/package/mosca) - MQTT Broker used by the Master Controller for all MQTT communications.  
+* [mDNS](https://www.npmjs.com/package/mdns) - mDNS protocol used by the Master Controller to announce MQTT and HTTP services on the local network.  
+* [liquid-pid](https://www.npmjs.com/package/liquid-pid) - PID control software for the PID heater control mode.  
+* [express](https://www.npmjs.com/package/express) - HTTP server used to serve the control UI application.  
+* [socket-io](https://www.npmjs.com/package/socket.io) - Client and server implementation of WebSocket protocol used for communication between the Master Controller server application and the client UI application.  
+* [jQuery](https://www.npmjs.com/package/jquery) - JavaScript cross-browser compatibility and helper library.  
+* [w1temp](https://www.npmjs.com/package/w1temp) - Library for 1-Wire Bus I/O.  
+* [jsonfile](https://www.npmjs.com/package/jsonfile) - Simple JSON file I/O library to handle permanent user settings like modes and labels. 
+
