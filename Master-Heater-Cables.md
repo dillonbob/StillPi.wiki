@@ -6,6 +6,10 @@ Below is a picture of my cables with my Master Controller.
 
 ![Heater cables.  ](https://github.com/dillonbob/media/blob/master/MasterCables.JPG)
 
+Below is the wiring diagram for the heater cables.  
+
+![Heater cable wiring diagram.  ](https://github.com/dillonbob/media/blob/master/CableWiring.png)
+
 ## Bill of Materials
 
 | Item                          | Qualtity |  Unit Cost  | Extended Cost | Source                                                                                                                         |
