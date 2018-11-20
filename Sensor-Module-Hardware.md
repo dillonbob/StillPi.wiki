@@ -6,7 +6,7 @@
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside1.JPG)
 
-
+Care must be taken when wiring the sensors.  The 1-Wire bus is sensitive to wiring topology.  If sensors 
 ![Sensor module wiring diagram.  ](https://github.com/dillonbob/media/blob/master/SensorModuleWiring.png)
 
 ## Sensor Module BoM
