@@ -24,15 +24,16 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
 ## Master Controller Setup
 1. [Download](https://www.raspberrypi.org/downloads/) and [install](https://www.raspberrypi.org/documentation/installation/installing-images/) Raspian OS to the SD card.  The headless version is what I used but the desktop version should work fine as well (untested).  Leave the SD Card in you machine and do not unmount it after burning the OS image.  
 2. Enable SSH and setup WiFi connection - [Follow steps 6 through 11 of the following tutorial.](https://desertbot.io/blog/setup-pi-zero-w-headless-wifi).  Stay connected via SSH after this step.  
-3. Install Node.JS:
-     - Get URL of latest node for ARM v6 (Rpi zero W) [here](https://nodejs.org/en/download/current/)
-     - Download latest version of Node.JS using the URL found in the previous step: *curl URL > filename*.  (for example Download it from Rpi command line: curl https://nodejs.org/dist/v10.10.0/node-v10.10.0-linux-armv6l.tar.xz > node-v10.10.0-linux-armv6l.tar.xz)
+3. Install SD Card in Raspberry Pi and boot.  
+4. Install Node.JS:
+     - Get URL of latest node for ARM v6 (Raspberry Pi Zero W) [here](https://nodejs.org/en/download/current/)
+     - Download latest version of Node.JS using the URL found in the previous step: *curl URL > filename*.  (for example *curl https://nodejs.org/dist/v10.10.0/node-v10.10.0-linux-armv6l.tar.xz > node-v10.10.0-linux-armv6l.tar.xz*)
      - Install to /usr/local using file downloaded in previous step - *tar --strip-components 1 -xf filename* (for example  *tar --strip-components 1 -xf ~/node-v10.10.0-linux-armv6l.tar.xz*)
      - Go back to home – 'cd ~'
      - Verify install: 
          - node –v
          - npm version
-4. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
+5. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
      - npm i -save liquid-pid
      - npm i -save mqtt
      - npm i -save mosca
@@ -43,11 +44,11 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
      - npm i --save onoff
      - npm i --save jquery
      - npm i --save w1temp
-5. Create a directory for StillPi - md ~/StillPi
-6. Change directory to the new StillPi directory - cd ~/StillPi
-7. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
-8. Setup automatic start for the StillPi app
+6. Create a directory for StillPi - md ~/StillPi
+7. Change directory to the new StillPi directory - cd ~/StillPi
+8. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
+9. Setup automatic start for the StillPi app
      - sudo nano /etc/rc.local
      - Add: *node /home/pi/StillPi/master.js* to the end of the file.  
 
-
+Exit the ssh connection and reboot Raspberry Pi.  
