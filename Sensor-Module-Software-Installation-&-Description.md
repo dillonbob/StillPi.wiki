@@ -15,10 +15,7 @@ The Sensor Module software is an Node.JS application.  It uses multiple Node.JS 
 - [mDNS](https://www.npmjs.com/package/mdns) - mDNS protocol used by the Master Controller to announce MQTT and HTTP services on the local network.  
 - [w1temp](https://www.npmjs.com/package/w1temp) - Library for 1-Wire Bus I/O.  
 
-In addition to these Node.JS packages, the Sensor Module uses other packages as well:
-- 
-
-## Master Controller Setup
+## Sensor Module Setup
 1. [Download](https://www.raspberrypi.org/downloads/) and [install](https://www.raspberrypi.org/documentation/installation/installing-images/) Raspian OS to the SD card.  The headless version is what I used but the desktop version should work fine as well (untested).  Leave the SD Card in you machine and do not unmount it after burning the OS image.  
 2. Enable SSH and setup WiFi connection - [Follow steps 6 through 11 of the following tutorial.](https://desertbot.io/blog/setup-pi-zero-w-headless-wifi).  Stay connected via SSH after this step.  
 3. Install SD Card in Raspberry Pi and boot.  
@@ -31,20 +28,19 @@ In addition to these Node.JS packages, the Sensor Module uses other packages as 
          - node –v
          - npm version
 5. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
-     - npm i -save liquid-pid
-     - npm i -save mqtt
-     - npm i -save mosca
-     - npm i -save jsonfile
-     - npm i -save mdns
-     - npm i -save express
-     - npm i -save socket.io
-     - npm i --save onoff
-     - npm i --save jquery
-     - npm i --save w1temp
-6. Create a directory for StillPi - md ~/StillPi
-7. Change directory to the new StillPi directory - cd ~/StillPi
-8. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
-9. Setup automatic start for the StillPi app
+     - npm install w1temp --save
+     - npm install mqtt --save
+     - npm install mdns –save
+6. Setup 1-Wire bus
+     - Per [https://pinout.xyz/pinout/1_wire]([https://pinout.xyz/pinout/1_wire)
+          - Add the following line to /boot/config.txt
+               - dtoverlay=w1-gpio
+7. Setup ability to use mDNS for service discovery
+     - sudo apt-get install libavahi-compat-libdnssd-dev
+8. Create a directory for StillPi - md ~/StillPi
+9. Change directory to the new StillPi directory - cd ~/StillPi
+10. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
+11. Setup automatic start for the StillPi app
      - sudo nano /etc/rc.local
      - Add: *node /home/pi/StillPi/master.js* to the end of the file.  
 
