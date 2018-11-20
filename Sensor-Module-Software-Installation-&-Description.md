@@ -5,8 +5,6 @@ The Sensor Module is built using the following technologies:
 - Node.JS - Application execution environment.  
 - MQTT - Telemetry messaging system.  Used for all communication between the Master Controller and Sensor modules.  
 - mDNS - Network discovery protocol.  The Master Controller announces its MQTT broker services for Sensor Modules to discover.  The Master Module also announces it's HTTP server that serves the user interface application.  
-- WebSocket - The WebSocket protocol is used for real-time communication between the web client UI and the Master Controller application to relay temperature values, to the UI and for user input on heater modes, labels, etc.  
-- AJAX - the combination of HTML5, CSS and JavaScript is used to create a smooth and user-friendly interface over the local network.  
 - 1-Wire Bus - 1-Wire bus temperature sensors and corresponding Node.JS software enables inexpensive temperature sensors that are easy to support in software.  
 
 
