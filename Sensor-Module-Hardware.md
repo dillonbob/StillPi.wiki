@@ -3,13 +3,19 @@
 The Master Controller can support one or more remote Sensor Modules.  The sensor modules connect wirelessly via WiFi to the Master and send a continuous stream of temperature readings around the distillery.  They are designed to run on rechargeable batteries although they can run just as well on a permanent power supply as well. 
  The Sensor Modules find the Master Controller on the network and announce themselves and the sensors they have attached.  This all happens automatically.  
 
-The hardware is quite simple.  [Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)
+The module has a USB cable coming out of it that is connected to a standard smartphone battery pack which is attached with Velcro.  The pack can be removed and charged when not in use.  The Raspberry Pi is very power efficient.  I tested my unit and it ran 48 straight hours on a single charge.  More than enough for multiple days of mashing and distilling.  
+
+Below are pictures of the outside of the Sensor module.  I use 2 such units, on with 2 sensors for the boiler(s) and another with 5 sensors for the column.  The column module monitors vapor temperature above and below the dephleg so that I can drive the column into equilibrium as I start a run and then control reflux as I proceed through the run.  The column module also monitors cooling water temperature at the outputs of the Dephleg and product condenser as well as the cooling water supply. On the column Sensor Module I attach a 2" pipe hanger so that I can hang the module from the top of the column nearby to the points that I want to measure.  The boiler module just sits on the ground near the boilers.  
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside3.JPG)
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside4.JPG)
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside1.JPG)
+
+The hardware itself is simply a Raspberry Pi sensors and a battery.  Below is a picture of the inside of the Sensor Module.  
+
+![Sensor Module inside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleInside1.JPG)
 
 Care must be taken when wiring the sensors.  The 1-Wire bus is sensitive to wiring topology.  If sensors 
 ![Sensor module wiring diagram.  ](https://github.com/dillonbob/media/blob/master/SensorModuleWiring.png)
