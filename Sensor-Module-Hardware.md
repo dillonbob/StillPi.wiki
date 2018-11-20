@@ -1,6 +1,9 @@
 # Sensor Module Hardware
 
-[Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)
+The Master Controller can support one or more remote Sensor Modules.  The sensor modules connect wirelessly via WiFi to the Master and send a continuous stream of temperature readings around the distillery.  They are designed to run on rechargeable batteries although they can run just as well on a permanent power supply as well. 
+ The Sensor Modules find the Master Controller on the network and announce themselves and the sensors they have attached.  This all happens automatically.  
+
+The hardware is quite simple.  [Raspberry Pi Sensor Wiring](http://web.craftbeerpi.com/hardware/)
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside3.JPG)
 
