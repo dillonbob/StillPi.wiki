@@ -37,9 +37,9 @@ The Sensor Module software is an Node.JS application.  It uses multiple Node.JS 
      - sudo apt-get install libavahi-compat-libdnssd-dev
 8. Create a directory for StillPi - md ~/StillPi
 9. Change directory to the new StillPi directory - cd ~/StillPi
-10. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
+10. Download the StillPi code - git clone https://github.com/dillonbob/StillPi-Slave.git
 11. Setup automatic start for the StillPi app
      - sudo nano /etc/rc.local
-     - Add: *node /home/pi/StillPi/master.js* to the end of the file.  
+     - Add: *node /home/pi/StillPi/slave.js* to the end of the file.  
 
 Exit the ssh connection and reboot Raspberry Pi.  
