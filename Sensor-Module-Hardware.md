@@ -13,11 +13,13 @@ Below are pictures of the outside of the Sensor module.  I use 2 such units, on 
 
 ![Sensor module outside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleOutside1.JPG)
 
-The hardware itself is simply a Raspberry Pi sensors and a battery.  Below is a picture of the inside of the Sensor Module.  
+The hardware itself is simply a Raspberry Pi, sensors and a battery.  Below is a picture of the inside of the Sensor Module.  
 
 ![Sensor Module inside.  ](https://github.com/dillonbob/media/blob/master/SensorModuleInside1.JPG)
 
-Care must be taken when wiring the sensors.  The 1-Wire bus is sensitive to wiring topology.  If sensors 
+Care must be taken when wiring the sensors.  The 1-Wire bus is sensitive to wiring topology.  If sensors don't work, work intermittently or produce erroneous data it's very likely caused by the sensor wiring topology.  As can be seen in the image above, I run a short wire from the Raspberry Pi to a crimp connector where all sensor wires connect.  This works well.  This wiring is borrowed from the 
+
+
 ![Sensor module wiring diagram.  ](https://github.com/dillonbob/media/blob/master/SensorModuleWiring.png)
 
 ## Sensor Module Bill of Materials
