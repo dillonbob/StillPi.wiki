@@ -50,6 +50,8 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
 8. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
 9. Setup automatic start for the StillPi app
      - sudo nano /etc/rc.local
-     - Add: *node /home/pi/StillPi/master.js* to the end of the file.  
+     - Add to the end of the file: 
+          - *cd /home/pi/StillPi/*  
+          - *node /home/pi/StillPi/master.js*
 
 Exit the ssh connection and reboot Raspberry Pi.  
