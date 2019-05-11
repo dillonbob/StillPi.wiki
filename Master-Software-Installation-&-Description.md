@@ -45,6 +45,7 @@ The Master Controller software is an Node.JS application.  It uses multiple Node
      - npm i --save onoff
      - npm i --save jquery
      - npm i --save w1temp
+     - npm i --save dragula
 6. Create a directory for StillPi - md ~/StillPi
 7. Change directory to the new StillPi directory - cd ~/StillPi
 8. Download the StillPi code - git clone https://github.com/dillonbob/StillPi.git
