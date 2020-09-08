@@ -25,16 +25,16 @@ The Sensor Module software is an Node.JS application.  It uses multiple Node.JS 
      - Verify install: 
          - node –v
          - npm version
-5. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
+5. Setup ability to use mDNS for service discovery
+     - sudo apt-get install libavahi-compat-libdnssd-dev
+6. Install all required Node.JS packages (in a future version of this application I will include an NPM package dependency file for easier installation).  Note that this process will take a long time.  Many of the packages have to be built from source.  It can take an hour or more per package to build.  :
      - npm install w1temp --save
      - npm install mqtt --save
      - npm install mdns –save
-6. Setup 1-Wire bus
+7. Setup 1-Wire bus
      - Per [https://pinout.xyz/pinout/1_wire]([https://pinout.xyz/pinout/1_wire)
           - Add the following line to /boot/config.txt
                - dtoverlay=w1-gpio
-7. Setup ability to use mDNS for service discovery
-     - sudo apt-get install libavahi-compat-libdnssd-dev
 8. Create a directory for StillPi - md ~/StillPi
 9. Change directory to the new StillPi directory - cd ~/StillPi
 10. Download the StillPi code - git clone https://github.com/dillonbob/StillPi-Slave.git
