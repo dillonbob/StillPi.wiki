@@ -38,7 +38,9 @@ The Sensor Module software is an Node.JS application.  It uses multiple Node.JS 
 8. Create a directory for StillPi - md ~/StillPi
 9. Change directory to the new StillPi directory - cd ~/StillPi
 10. Download the StillPi code - git clone https://github.com/dillonbob/StillPi-Slave.git
-11. Setup automatic start for the StillPi app
+11. Make a directory for the configuration file to live in: 
+     - mkdir configuration
+12. Setup automatic start for the StillPi app
      - sudo nano /etc/rc.local
      - Add: *node /home/pi/StillPi/slave.js* to the end of the file.  
 
